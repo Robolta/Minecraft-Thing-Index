@@ -1,0 +1,20 @@
+{
+	"HOSTILE":{
+		"description":"Mobs which can attack the player unprompted",
+		"members":[
+
+		]
+	},
+	"NEUTRAL":{
+		"description":"Mobs which can attack the player but not unprompted",
+		"members":[
+
+		]
+	},
+	"PASSIVE":{
+		"description":"Mobs which cannot attack the player",
+		"members":[
+
+		]
+	}
+}

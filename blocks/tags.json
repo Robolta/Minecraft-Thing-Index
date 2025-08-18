@@ -1,0 +1,44 @@
+{
+	"COLORED":{
+		"description":"Dyed blocks",
+		"members":[
+
+		]
+	},
+	"FULL":{
+		"description":"Blocks which occupy their full 1x1x1 meter volume",
+		"members":[
+
+		]
+	},
+	"LIQUID":{
+		"description":"Water and lava",
+		"members":[
+
+		]
+	},
+	"ORE":{
+		"description":"Ore blocks and their derivatives",
+		"members":[
+
+		]
+	},
+	"PURE":{
+		"description":"Ores as a block",
+		"members":[
+
+		]
+	},
+	"ROCK":{
+		"description":"Rock-like blocks and their derivatives",
+		"members":[
+
+		]
+	},
+	"WOODEN":{
+		"description":"Log blocks and their derivatives",
+		"members":[
+
+		]
+	}
+}
