@@ -1,7 +1,7 @@
 {
-	"name":"Zombified Piglin",
-	"identifier":"zombified_piglin",
-	"tags":[
-
+	"identifier": "zombified_piglin",
+	"name": "Zombified Piglin",
+	"tags": [
+		"NEUTRAL"
 	]
 }

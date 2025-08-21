@@ -1,7 +1,7 @@
 {
-	"name":"Snow Golem",
-	"identifier":"snow_golem",
-	"tags":[
-
+	"identifier": "snow_golem",
+	"name": "Snow Golem",
+	"tags": [
+		"PASSIVE"
 	]
 }

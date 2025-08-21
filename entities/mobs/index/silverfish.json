@@ -1,7 +1,7 @@
 {
-	"name":"Silverfish",
-	"identifier":"silverfish",
-	"tags":[
-
+	"identifier": "silverfish",
+	"name": "Silverfish",
+	"tags": [
+		"HOSTILE"
 	]
 }

@@ -1,7 +1,7 @@
 {
-	"name":"Tadpole",
-	"identifier":"tadpole",
-	"tags":[
-
+	"identifier": "tadpole",
+	"name": "Tadpole",
+	"tags": [
+		"PASSIVE"
 	]
 }

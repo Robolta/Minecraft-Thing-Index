@@ -1,7 +1,7 @@
 {
-	"name":"Endermite",
-	"identifier":"endermite",
-	"tags":[
-
+	"identifier": "endermite",
+	"name": "Endermite",
+	"tags": [
+		"HOSTILE"
 	]
 }

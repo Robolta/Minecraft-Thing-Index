@@ -1,7 +1,7 @@
 {
-	"name":"Bogged",
-	"identifier":"bogged",
-	"tags":[
-
+	"identifier": "bogged",
+	"name": "Bogged",
+	"tags": [
+		"HOSTILE"
 	]
 }

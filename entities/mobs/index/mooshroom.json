@@ -1,7 +1,7 @@
 {
-	"name":"Mooshroom",
-	"identifier":"mooshroom",
-	"tags":[
-
+	"identifier": "mooshroom",
+	"name": "Mooshroom",
+	"tags": [
+		"PASSIVE"
 	]
 }

@@ -1,7 +1,7 @@
 {
-	"name":"Ocelot",
-	"identifier":"ocelot",
-	"tags":[
-
+	"identifier": "ocelot",
+	"name": "Ocelot",
+	"tags": [
+		"PASSIVE"
 	]
 }

@@ -1,7 +1,7 @@
 {
-	"name":"Zombie Villager",
-	"identifier":"zombie_villager",
-	"tags":[
-
+	"identifier": "zombie_villager",
+	"name": "Zombie Villager",
+	"tags": [
+		"HOSTILE"
 	]
 }

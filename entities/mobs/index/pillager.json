@@ -1,7 +1,7 @@
 {
-	"name":"Pillager",
-	"identifier":"pillager",
-	"tags":[
-
+	"identifier": "pillager",
+	"name": "Pillager",
+	"tags": [
+		"HOSTILE"
 	]
 }

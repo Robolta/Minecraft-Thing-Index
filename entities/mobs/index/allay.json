@@ -1,7 +1,7 @@
 {
-	"name":"Allay",
-	"identifier":"allay",
-	"tags":[
-
+	"identifier": "allay",
+	"name": "Allay",
+	"tags": [
+		"PASSIVE"
 	]
 }

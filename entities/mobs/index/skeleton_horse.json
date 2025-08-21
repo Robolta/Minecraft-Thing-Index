@@ -1,7 +1,7 @@
 {
-	"name":"Skeleton Horse",
-	"identifier":"skeleton_horse",
-	"tags":[
-
+	"identifier": "skeleton_horse",
+	"name": "Skeleton Horse",
+	"tags": [
+		"PASSIVE"
 	]
 }

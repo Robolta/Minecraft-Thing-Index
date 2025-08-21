@@ -1,7 +1,7 @@
 {
-	"name":"Hoglin",
-	"identifier":"hoglin",
-	"tags":[
-
+	"identifier": "hoglin",
+	"name": "Hoglin",
+	"tags": [
+		"HOSTILE"
 	]
 }

@@ -1,7 +1,7 @@
 {
-	"name":"Slime",
-	"identifier":"slime",
-	"tags":[
-
+	"identifier": "slime",
+	"name": "Slime",
+	"tags": [
+		"HOSTILE"
 	]
 }

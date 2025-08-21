@@ -1,7 +1,7 @@
 {
-	"name":"Llama",
-	"identifier":"llama",
-	"tags":[
-
+	"identifier": "llama",
+	"name": "Llama",
+	"tags": [
+		"NEUTRAL"
 	]
 }

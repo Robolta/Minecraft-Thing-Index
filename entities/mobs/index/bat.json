@@ -1,7 +1,7 @@
 {
-	"name":"Bat",
-	"identifier":"bat",
-	"tags":[
-
+	"identifier": "bat",
+	"name": "Bat",
+	"tags": [
+		"PASSIVE"
 	]
 }

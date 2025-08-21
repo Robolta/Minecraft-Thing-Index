@@ -1,7 +1,7 @@
 {
-	"name":"Piglin",
-	"identifier":"piglin",
-	"tags":[
-
+	"identifier": "piglin",
+	"name": "Piglin",
+	"tags": [
+		"NEUTRAL"
 	]
 }

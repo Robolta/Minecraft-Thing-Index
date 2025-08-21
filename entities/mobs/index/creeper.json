@@ -1,7 +1,7 @@
 {
-	"name":"Creeper",
-	"identifier":"creeper",
-	"tags":[
-
+	"identifier": "creeper",
+	"name": "Creeper",
+	"tags": [
+		"HOSTILE"
 	]
 }

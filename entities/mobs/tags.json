@@ -1,18 +1,18 @@
 {
 	"HOSTILE":{
-		"description":"Mobs which can attack the player unprompted",
+		"description":"Mobs which will always try to attack the player",
 		"members":[
 
 		]
 	},
 	"NEUTRAL":{
-		"description":"Mobs which can attack the player but not unprompted",
+		"description":"Mobs which will sometimes try to attack the player, but not always",
 		"members":[
 
 		]
 	},
 	"PASSIVE":{
-		"description":"Mobs which cannot attack the player",
+		"description":"Mobs which don't try to attack the player",
 		"members":[
 
 		]

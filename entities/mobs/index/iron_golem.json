@@ -1,7 +1,7 @@
 {
-	"name":"Iron Golem",
-	"identifier":"iron_golem",
-	"tags":[
-
+	"identifier": "iron_golem",
+	"name": "Iron Golem",
+	"tags": [
+		"NEUTRAL"
 	]
 }

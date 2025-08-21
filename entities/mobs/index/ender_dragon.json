@@ -1,7 +1,7 @@
 {
-	"name":"Ender Dragon",
-	"identifier":"ender_dragon",
-	"tags":[
-
+	"identifier": "ender_dragon",
+	"name": "Ender Dragon",
+	"tags": [
+		"HOSTILE"
 	]
 }

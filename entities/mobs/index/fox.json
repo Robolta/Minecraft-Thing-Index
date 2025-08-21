@@ -1,7 +1,7 @@
 {
-	"name":"Fox",
-	"identifier":"fox",
-	"tags":[
-
+	"identifier": "fox",
+	"name": "Fox",
+	"tags": [
+		"NEUTRAL"
 	]
 }

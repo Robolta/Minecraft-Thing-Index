@@ -1,7 +1,7 @@
 {
-	"name":"Dolphin",
-	"identifier":"dolphin",
-	"tags":[
-
+	"identifier": "dolphin",
+	"name": "Dolphin",
+	"tags": [
+		"NEUTRAL"
 	]
 }

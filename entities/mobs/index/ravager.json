@@ -1,7 +1,7 @@
 {
-	"name":"Ravager",
-	"identifier":"ravager",
-	"tags":[
-
+	"identifier": "ravager",
+	"name": "Ravager",
+	"tags": [
+		"HOSTILE"
 	]
 }

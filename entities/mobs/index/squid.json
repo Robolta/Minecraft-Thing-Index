@@ -1,7 +1,7 @@
 {
-	"name":"Squid",
-	"identifier":"squid",
-	"tags":[
-
+	"identifier": "squid",
+	"name": "Squid",
+	"tags": [
+		"PASSIVE"
 	]
 }

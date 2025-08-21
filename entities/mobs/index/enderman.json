@@ -1,7 +1,7 @@
 {
-	"name":"Enderman",
-	"identifier":"enderman",
-	"tags":[
-
+	"identifier": "enderman",
+	"name": "Enderman",
+	"tags": [
+		"NEUTRAL"
 	]
 }

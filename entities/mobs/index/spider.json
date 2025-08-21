@@ -1,7 +1,7 @@
 {
-	"name":"Spider",
-	"identifier":"spider",
-	"tags":[
-
+	"identifier": "spider",
+	"name": "Spider",
+	"tags": [
+		"NEUTRAL"
 	]
 }

@@ -1,7 +1,7 @@
 {
-	"name":"Glow Squid",
-	"identifier":"glow_squid",
-	"tags":[
-
+	"identifier": "glow_squid",
+	"name": "Glow Squid",
+	"tags": [
+		"PASSIVE"
 	]
 }

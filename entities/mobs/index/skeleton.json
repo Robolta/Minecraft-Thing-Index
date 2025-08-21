@@ -1,7 +1,7 @@
 {
-	"name":"Skeleton",
-	"identifier":"skeleton",
-	"tags":[
-
+	"identifier": "skeleton",
+	"name": "Skeleton",
+	"tags": [
+		"HOSTILE"
 	]
 }

@@ -1,7 +1,7 @@
 {
-	"name":"Creaking",
-	"identifier":"creaking",
-	"tags":[
-
+	"identifier": "creaking",
+	"name": "Creaking",
+	"tags": [
+		"HOSTILE"
 	]
 }

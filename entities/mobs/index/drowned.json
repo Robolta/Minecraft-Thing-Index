@@ -1,7 +1,7 @@
 {
-	"name":"Drowned",
-	"identifier":"drowned",
-	"tags":[
-
+	"identifier": "drowned",
+	"name": "Drowned",
+	"tags": [
+		"NEUTRAL"
 	]
 }

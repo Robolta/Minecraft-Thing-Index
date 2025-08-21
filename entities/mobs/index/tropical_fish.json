@@ -1,7 +1,7 @@
 {
-	"name":"Tropical Fish",
-	"identifier":"tropical_fish",
-	"tags":[
-
+	"identifier": "tropical_fish",
+	"name": "Tropical Fish",
+	"tags": [
+		"PASSIVE"
 	]
 }

@@ -1,7 +1,7 @@
 {
-	"name":"Wither",
-	"identifier":"wither",
-	"tags":[
-
+	"identifier": "wither",
+	"name": "Wither",
+	"tags": [
+		"HOSTILE"
 	]
 }

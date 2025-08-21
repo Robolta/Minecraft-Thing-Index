@@ -1,7 +1,7 @@
 {
-	"name":"Magma Cube",
-	"identifier":"magma_cube",
-	"tags":[
-
+	"identifier": "magma_cube",
+	"name": "Magma Cube",
+	"tags": [
+		"HOSTILE"
 	]
 }

@@ -1,7 +1,7 @@
 {
-	"name":"Cave Spider",
-	"identifier":"cave_spider",
-	"tags":[
-
+	"identifier": "cave_spider",
+	"name": "Cave Spider",
+	"tags": [
+		"NEUTRAL"
 	]
 }

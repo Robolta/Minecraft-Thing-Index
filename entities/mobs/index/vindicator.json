@@ -1,7 +1,7 @@
 {
-	"name":"Vindicator",
-	"identifier":"vindicator",
-	"tags":[
-
+	"identifier": "vindicator",
+	"name": "Vindicator",
+	"tags": [
+		"HOSTILE"
 	]
 }

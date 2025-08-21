@@ -1,7 +1,7 @@
 {
-	"name":"Wandering Trader",
-	"identifier":"wandering_trader",
-	"tags":[
-
+	"identifier": "wandering_trader",
+	"name": "Wandering Trader",
+	"tags": [
+		"PASSIVE"
 	]
 }

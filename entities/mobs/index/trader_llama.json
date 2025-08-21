@@ -1,7 +1,7 @@
 {
-	"name":"Trader Llama",
-	"identifier":"trader_llama",
-	"tags":[
-
+	"identifier": "trader_llama",
+	"name": "Trader Llama",
+	"tags": [
+		"NEUTRAL"
 	]
 }

@@ -1,7 +1,7 @@
 {
-	"name":"Cod",
-	"identifier":"cod",
-	"tags":[
-
+	"identifier": "cod",
+	"name": "Cod",
+	"tags": [
+		"PASSIVE"
 	]
 }

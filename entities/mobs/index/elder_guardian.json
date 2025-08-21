@@ -1,7 +1,7 @@
 {
-	"name":"Elder Guardian",
-	"identifier":"elder_guardian",
-	"tags":[
-
+	"identifier": "elder_guardian",
+	"name": "Elder Guardian",
+	"tags": [
+		"HOSTILE"
 	]
 }

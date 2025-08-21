@@ -1,7 +1,7 @@
 {
-	"name":"Strider",
-	"identifier":"strider",
-	"tags":[
-
+	"identifier": "strider",
+	"name": "Strider",
+	"tags": [
+		"PASSIVE"
 	]
 }
